@@ -1,8 +1,22 @@
-<p align="center">
+<div align="center">
   <strong>φ</strong>
-</p>
+  <h1>Looker Studio Templates</h1>
+  <p><em>Strategic dashboard templates for e-commerce analytics</em></p>
+  <p>
+    <a href="https://github.com/elidadutra187/looker-studio-templates">Repository</a> ·
+    <a href="https://github.com/elidadutra187">GitHub Profile</a>
+  </p>
+</div>
 
-# Looker Studio Templates
+
+## Positioning
+
+This repository is part of the `φ` portfolio by [Élida Dutra](https://github.com/elidadutra187), focused on practical systems for e-commerce, automation, analytics, content generation and growth operations.
+
+**Repository:** [elidadutra187/looker-studio-templates](https://github.com/elidadutra187/looker-studio-templates)  
+**GitHub:** [https://github.com/elidadutra187](https://github.com/elidadutra187)  
+**Purpose:** Strategic dashboard templates for e-commerce analytics
+
 
 > Strategic dashboard templates for e-commerce analytics
 
@@ -199,3 +213,10 @@ MIT
   <strong>φ</strong><br>
   <em>Building intelligent systems at the intersection of marketing, data, and AI</em>
 </p>
+
+<div align="center">
+  <strong>φ</strong>
+  <br />
+  <sub>Built and maintained by <a href="https://github.com/elidadutra187">Élida Dutra</a>.</sub>
+</div>
+
