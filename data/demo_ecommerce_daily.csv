@@ -1,0 +1,10 @@
+date,channel,sessions,orders,revenue_brl,ad_spend_brl,new_customers
+2026-01-01,paid_search,420,12,2400,600,9
+2026-01-01,paid_social,380,8,1440,480,7
+2026-01-01,organic,210,7,1260,0,5
+2026-01-02,paid_search,450,15,3000,650,11
+2026-01-02,paid_social,410,9,1620,510,7
+2026-01-02,organic,240,8,1440,0,6
+2026-01-03,paid_search,390,10,2000,550,8
+2026-01-03,paid_social,430,11,1980,520,9
+2026-01-03,organic,260,9,1620,0,6
