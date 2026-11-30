@@ -1,0 +1,7 @@
+snapshot_date,sku,product_name,stock_units,reserved_units,reorder_point,unit_cost_brl
+2026-01-01,DEMO-001,Caderno Aurora,12,2,5,18
+2026-01-01,DEMO-002,Caderno Aurora,5,1,5,22
+2026-01-01,DEMO-003,Caneca Horizonte,0,0,4,12
+2026-01-02,DEMO-001,Caderno Aurora,10,2,5,18
+2026-01-02,DEMO-002,Caderno Aurora,3,1,5,22
+2026-01-02,DEMO-003,Caneca Horizonte,8,0,4,12
