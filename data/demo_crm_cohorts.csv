@@ -1,0 +1,7 @@
+cohort_date,source,leads,qualified,quoted,won,booked_revenue_brl
+2026-01-01,inbound,50,30,20,8,1600
+2026-01-01,referral,20,18,12,6,1800
+2026-01-02,inbound,40,24,16,5,1000
+2026-01-02,referral,15,12,8,3,900
+2026-01-03,inbound,30,18,10,0,0
+2026-01-03,referral,0,0,0,0,0

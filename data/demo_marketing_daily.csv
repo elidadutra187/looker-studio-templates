@@ -1,0 +1,7 @@
+date,channel,impressions,clicks,leads,new_customers,attributed_orders,attributed_revenue_brl,ad_spend_brl,variable_cost_brl
+2026-01-01,paid_search,10000,400,40,8,10,2000,500,900
+2026-01-01,paid_social,18000,360,30,6,8,1200,400,600
+2026-01-02,paid_search,11000,440,44,10,12,2400,550,1050
+2026-01-02,paid_social,16000,320,28,5,6,900,350,450
+2026-01-03,paid_search,9000,360,36,7,9,1800,450,800
+2026-01-03,paid_social,15000,300,24,0,0,0,300,0
